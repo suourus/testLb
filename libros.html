@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Libros</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header class="header-biblioteca">
+            <div class="titulo-animado">Biblioteca Lorem</div>
+        </header>
+
+        <nav class="bg-blue-600 border-b flex flex-col md:flex-row justify-around items-center">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="libros.html" class="nav-link">Libros</a>
+            <a href="socios.html" class="nav-link">Socios</a>
+        </nav>
+
+        <main class="main-container">
+            <section class="col-principal">
+                <h2 class="text-xl font-bold mb-4">Listado de libros</h2>
+                <div class="overflow-x-auto">
+                    <table class="tabla-libros">
+                        <thead>
+                            <tr>
+                                <th class="tabla-header">Título del libro</th>
+                                <th class="tabla-header">Calificación</th>
+                                <th class="tabla-header">Enlace</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="tabla-celda">El Principito</td>
+                                <td class="tabla-celda">4.7/5</td>
+                                <td class="tabla-celda"><a href="detalles.html#principito" class="text-blue-600 underline">Ver</a></td>
+                            </tr>
+                            <tr>
+                                <td class="tabla-celda">Juan Salvador Gaviota</td>
+                                <td class="tabla-celda">4.3/5</td>
+                                <td class="tabla-celda"><a href="detalles.html#gaviota" class="text-blue-600 underline">Ver</a></td>
+                            </tr>
+                            <tr>
+                                <td class="tabla-celda">El Lazarillo de Tormes</td>
+                                <td class="tabla-celda">4.2/5</td>
+                                <td class="tabla-celda"><a href="detalles.html#lazarillo" class="text-blue-600 underline">Ver</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <aside class="col-lateral">
+                <div class="carta">
+                    <h3 class="font-bold border-b mb-3 pb-1">Filtrar por Categoría</h3>
+                    <form class="space-y-2">
+                        <label class="flex items-center gap-2"><input type="checkbox"> Sátira</label>
+                        <label class="flex items-center gap-2"><input type="checkbox"> Fábula</label>
+                        <label class="flex items-center gap-2"><input type="checkbox"> Autoayuda</label>
+                    </form>
+                </div>
+            </aside>
+        </main>
+
+        <footer class="footer-sitio">
+            <div class="max-w-7xl mx-auto p-8"> 
+                <div class="flex flex-col items-left"> 
+                    <h3 class="font-bold text-lg mb-2">Contacto</h3>
+                    <p>Av. Belgrano (s) 1912</p>
+                    <p>Tel: +54 385 450-1234</p>
+                </div>
+            </div>
+            <p class="bg-gray-600 text-center text-gray-400 py-2">Biblioteca Lorem</p>
+        </footer>
+    </body>
+</html>

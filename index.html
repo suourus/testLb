@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <link rel="stylesheet" href="css/style.css">
+        <title>Biblioteca</title>
+    </head>
+    <body>
+        <header class="header-biblioteca">
+            <div class="titulo-animado">Biblioteca Lorem</div>
+        </header>
+
+        <nav class="bg-blue-600 border-b flex flex-col md:flex-row justify-around items-center">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="libros.html" class="nav-link">Libros</a>
+            <a href="socios.html" class="nav-link">Socios</a>
+        </nav>
+
+        <div class="text-center my-4">
+            <a href="#contacto" class="btn-primario">Enviar Consulta</a>
+        </div>
+
+        <main class="main-container">
+            <section class="col-principal">
+                <h2 class="text-2xl font-bold">Libros más solicitados</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <article class="carta">
+                        <a href="detalles.html#principito">
+                            <h3 class="font-bold mb-[10px] bg-gray-50">El Principito</h3>
+                            <img src="imagenes/Principito.jpg" alt="alt" class="std-imagenes-main"/>
+                            <p class="text-sm text-black mt-[10px] bg-gray-50">Antoine de Saint-Exupéry</p>
+                            <i class="fa-solid fa-star text-sm" style="color: rgb(255, 212, 59);">4.7/ 5</i>
+                        </a>
+                    </article>
+                    <article class="carta">
+                        <a href="detalles.html#gaviota">
+                            <h3 class="font-bold mb-[10px] bg-gray-50">Juan Salvador Gaviota</h3>
+                            <img src="imagenes/Gaviota.jpg" alt="alt" class="std-imagenes-main"/>
+                            <p class="text-sm text-black mt-[10px] bg-gray-50">Richard Bach</p>
+                            <i class="fa-solid fa-star text-sm" style="color: rgb(255, 212, 59);">4.3/ 5</i>
+                        </a>
+                    </article>
+                    <article class="carta">
+                        <a href="detalles.html#lazarillo">
+                            <h3 class="font-bold mb-[10px] bg-gray-50">El Lazarillo de Tormes</h3>
+                            <img src="imagenes/Lazarillo.jpg" alt="alt" class="std-imagenes-main"/>
+                            <p class="text-sm text-black mt-[10px] bg-gray-50">Anónimo</p>
+                            <i class="fa-solid fa-star text-sm" style="color: rgb(255, 212, 59);">4.2/ 5</i>
+                        </a>                    
+                    </article>
+                </div>
+            </section>
+
+            <aside class="col-lateral">
+                <div class="carta">
+                    <h3 class="font-bold mb-2">Buscador</h3>
+                    <input type="text" placeholder="Buscar libro" class="input-form">
+                </div>
+                <div class="carta">
+                    <h3 class="font-bold mb-2">Seguinos</h3>
+                    <div class="flex gap-5 justify-center">
+                        <a href="https://www.facebook.com/zamoraSDE/">
+                            <i class="fa-brands fa-facebook text-blue-600 hover:text-blue-800 text-2xl p-[3px] bg-white rounded-xl"></i> 
+                        </a>
+                        <a href="https://www.instagram.com/gzamorasde/">
+                            <i class="fa-brands fa-instagram text-2xl p-[3px] bg-white rounded-xl" style="color: rgb(186, 39, 189);"></i> 
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=GEujFuBYDMI">
+                            <i class="fa-brands fa-youtube text-2xl p-[3px] bg-white rounded-xl" style="color: rgb(255, 0, 0);"></i>
+                        </a>
+                    </div>
+                </div>
+            </aside>
+        </main>
+
+        <footer id="contacto" class="footer-sitio">
+            <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="font-bold mt-[100px] mr-10">Contacto</h3>
+                    <p>Av. Belgrano (s) 1912</p>
+                    <p>Tel: +54 385 450-1234</p>
+                </div>
+                <form class="bg-gray-300 p-4 rounded-xl flex flex-col gap-4 mt-10">
+                    <h3 class="font-bold">Consultas</h3>
+                    <div class=" flex flex-col gap-1">
+                        <input type="email" placeholder="Tu correo" class="input-form">
+                        <textarea placeholder="Mensaje" class="input-form min-h-[100px] mt-[10px]"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primario self-center">Enviar</button>
+                </form>
+            </div>
+            <div class="bg-gray-600 mt-[20px]">
+                <p class="text-center bg-gray-600 text-gray-400 py-2">Biblioteca Lorem</p>
+            </div>
+        </footer>
+    </body>
+</html>
